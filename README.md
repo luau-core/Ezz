@@ -1,2 +1,0 @@
-# Ezz
-GHOST MOREIRA Scripts
